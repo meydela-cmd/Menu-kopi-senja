@@ -23,3 +23,11 @@ button.sekunder { border-color:var(--coklat); }
 .lengkap h3 { margin-top:0; color:var(--jingga); }
 .lengkap ul { list-style:none; margin:0; padding:0; }
 .lengkap li { display:flex; justify-content:space-between; gap:.5rem; padding:.3rem 0; border-bottom:1px dashed #0002; }
+
+/* Dinosaurus */
+.dino-logo { display:inline-block; animation:goyang 2s ease-in-out infinite; transform-origin:bottom center; }
+@keyframes goyang { 0%,100%{transform:rotate(-8deg)} 50%{transform:rotate(8deg)} }
+.jalan { overflow:hidden; height:3.5rem; margin:1.5rem 0 .5rem; border-bottom:3px dashed var(--jingga); }
+.dino-jalan { display:inline-block; font-size:2.8rem; animation:jalan 12s linear infinite; }
+@keyframes jalan { from{transform:translateX(-4rem) scaleX(-1)} to{transform:translateX(100vw) scaleX(-1)} }
+@media (prefers-reduced-motion: reduce) { .dino-logo,.dino-jalan{animation:none} }
