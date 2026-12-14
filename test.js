@@ -1,8 +1,8 @@
 const assert = require("assert");
 global.MENU = null;
 const fs = require("fs");
-eval(fs.readFileSync(__dirname + "/menu.js", "utf8") + "; global.MENU = MENU; global.KONDISI = KONDISI;");
-const { kondisiDariCuaca, rekomendasi } = require("./rekomendasi.js");
+eval(fs.readFileSync(__dirname + "/public/menu.js", "utf8") + "; global.MENU = MENU; global.KONDISI = KONDISI;");
+const { kondisiDariCuaca, rekomendasi } = require("./public/rekomendasi.js");
 
 assert.strictEqual(kondisiDariCuaca(95, 25), "badai");
 assert.strictEqual(kondisiDariCuaca(63, 25), "hujan");

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk — Kedai Kopi Senja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>☕ Kedai Kopi Senja <span class="dino-logo">🦖</span></h1><p>Silakan masuk</p></header>
+  <main>
+    <form id="form" class="login">
+      <label>Username <input name="username" autocomplete="username" required maxlength="64"></label>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+      <p id="galat" class="galat" role="alert"></p>
+      <button type="submit">Masuk</button>
+    </form>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>

@@ -57,3 +57,8 @@ $("btn-otomatis").addEventListener("click", cuacaOtomatis);
 
 tampilMenuLengkap();
 cuacaOtomatis();
+
+$("btn-keluar").addEventListener("click", async () => {
+  await fetch("/api/logout", { method: "POST" });
+  location.href = "/login.html";
+});
