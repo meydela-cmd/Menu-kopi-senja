@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kedai Kopi Senja — Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>☕ Kedai Kopi Senja</h1>
+    <p>Menu pilihan sesuai cuaca hari ini</p>
+  </header>
+  <main>
+    <section class="cuaca">
+      <div id="cuaca-ikon" class="ikon-besar">…</div>
+      <div>
+        <h2 id="cuaca-label">Memuat cuaca…</h2>
+        <p id="cuaca-pesan"></p>
+        <p id="cuaca-sumber" class="kecil"></p>
+      </div>
+    </section>
+
+    <h2>3 Rekomendasi untuk Anda</h2>
+    <div id="rekomendasi" class="grid"></div>
+
+    <h2>Ubah cuaca</h2>
+    <div id="pilih-cuaca" class="pilihan"></div>
+    <button id="btn-otomatis" class="sekunder">📍 Pakai cuaca lokasi saya</button>
+
+    <h2>Menu Lengkap</h2>
+    <div id="menu-lengkap" class="lengkap"></div>
+    <p class="kecil">* Semua menu dan harga adalah data dummy.</p>
+  </main>
+  <script src="menu.js"></script>
+  <script src="rekomendasi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
