@@ -1,7 +1,7 @@
-:root { --coklat:#4a2c1a; --krem:#fbf3e8; --jingga:#e07a2f; }
+:root { --coklat:#5c1f3d; --krem:#fff0f6; --jingga:#e91e8c; }
 * { box-sizing: border-box; }
 body { margin:0; font-family: system-ui, sans-serif; background:var(--krem); color:var(--coklat); }
-header { background:linear-gradient(135deg,#4a2c1a,#b5541c); color:#fff; text-align:center; padding:2rem 1rem; }
+header { background:linear-gradient(135deg,#ff7eb6,#e91e8c); color:#fff; text-align:center; padding:2rem 1rem; }
 header h1 { margin:0; } header p { margin:.3rem 0 0; opacity:.9; }
 main { max-width:900px; margin:0 auto; padding:1rem; }
 .cuaca { display:flex; gap:1rem; align-items:center; background:#fff; border-radius:16px; padding:1rem 1.25rem; box-shadow:0 2px 8px #0001; margin-top:-1.5rem; }
